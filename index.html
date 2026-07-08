@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>资源搜搜搜 — 全网资源搜索与精选推荐</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="logo">📚 资源搜搜搜</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="菜单">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#search-section">搜索</a></li>
+                <li><a href="#categories">分类</a></li>
+                <li><a href="#free-resources">免费资源</a></li>
+                <li><a href="#premium">VIP专属</a></li>
+                <li><a href="#about">关于</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <header class="hero">
+        <div class="container hero-content">
+            <h1>海量资源，一站搜齐</h1>
+            <p>电子书 · 游戏 · 漫画 · 音乐 · 影视 — 精选推荐，每日更新</p>
+            <div class="hero-stats">
+                <span class="stat"><strong>10,000+</strong> 资源收录</span>
+                <span class="stat"><strong>500+</strong> 每日新增</span>
+                <span class="stat"><strong>10,000+</strong> 会员</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 搜索区域 -->
+    <section id="search-section" class="search-section">
+        <div class="container">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="搜索你想要的资源... 输入关键词回车搜索" autocomplete="off">
+                <button id="searchBtn" class="btn btn-primary">🔍 搜索</button>
+                <div class="search-tags">
+                    <span class="tag">热门：</span>
+                    <span class="hot-tag" data-keyword="写真集">写真集</span>
+                    <span class="hot-tag" data-keyword="独立游戏">独立游戏</span>
+                    <span class="hot-tag" data-keyword="经典漫画">经典漫画</span>
+                    <span class="hot-tag" data-keyword="无损音乐">无损音乐</span>
+                    <span class="hot-tag" data-keyword="高分电影">高分电影</span>
+                </div>
+            </div>
+            <div id="searchResults" class="search-results" style="display:none;"></div>
+        </div>
+    </section>
+
+    <!-- 分类板块 -->
+    <section id="categories" class="categories-section">
+        <div class="container">
+            <h2 class="section-title">资源分类</h2>
+            <div class="category-grid">
+                <div class="category-card" data-category="ebook">
+                    <div class="category-icon">📖</div>
+                    <h3>电子书</h3>
+                    <p>技术文档、小说、写真集、教材、期刊</p>
+                    <span class="category-count">3,200+ 本</span>
+                </div>
+                <div class="category-card" data-category="game">
+                    <div class="category-icon">🎮</div>
+                    <h3>游戏</h3>
+                    <p>独立游戏、怀旧经典、模拟经营、策略</p>
+                    <span class="category-count">2,800+ 款</span>
+                </div>
+                <div class="category-card" data-category="comic">
+                    <div class="category-icon">🎨</div>
+                    <h3>漫画</h3>
+                    <p>日漫、国漫、韩漫、经典连载</p>
+                    <span class="category-count">1,500+ 部</span>
+                </div>
+                <div class="category-card" data-category="music">
+                    <div class="category-icon">🎵</div>
+                    <h3>音乐</h3>
+                    <p>无损音质、OST、古典、流行</p>
+                    <span class="category-count">5,000+ 首</span>
+                </div>
+                <div class="category-card" data-category="movie">
+                    <div class="category-icon">🎬</div>
+                    <h3>影视</h3>
+                    <p>电影、动漫、纪录片、剧集</p>
+                    <span class="category-count">2,000+ 部</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 免费资源展示 -->
+    <section id="free-resources" class="free-resources-section">
+        <div class="container">
+            <h2 class="section-title">🆓 今日免费推荐</h2>
+            <div class="resource-tabs">
+                <button class="tab-btn active" data-tab="ebook">电子书</button>
+                <button class="tab-btn" data-tab="game">游戏</button>
+                <button class="tab-btn" data-tab="comic">漫画</button>
+                <button class="tab-btn" data-tab="music">音乐</button>
+                <button class="tab-btn" data-tab="movie">影视</button>
+            </div>
+            <div class="tab-content" id="tabContent">
+                <!-- 动态填充 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- VIP 专属 -->
+    <section id="premium" class="premium-section">
+        <div class="container">
+            <h2 class="section-title">⭐ VIP 专属资源</h2>
+            <p class="section-desc">加入会员，解锁全部精选资源 + 每日优先推送 + 一对一搜索服务</p>
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <h3>月度会员</h3>
+                    <div class="price">¥29<span>/月</span></div>
+                    <ul class="features">
+                        <li>✅ 全部免费资源</li>
+                        <li>✅ VIP专区资源</li>
+                        <li>✅ 每日优先推送</li>
+                        <li>✅ 基础搜索服务</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">加入会员</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="badge">最受欢迎</div>
+                    <h3>季度会员</h3>
+                    <div class="price">¥69<span>/季</span></div>
+                    <ul class="features">
+                        <li>✅ 全部免费资源</li>
+                        <li>✅ VIP专区资源</li>
+                        <li>✅ 每日优先推送</li>
+                        <li>✅ 一对一搜索服务</li>
+                        <li>✅ 专属资源定制</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">加入会员</a>
+                </div>
+                <div class="pricing-card">
+                    <h3>年度会员</h3>
+                    <div class="price">¥199<span>/年</span></div>
+                    <ul class="features">
+                        <li>✅ 全部免费资源</li>
+                        <li>✅ VIP专区资源</li>
+                        <li>✅ 每日优先推送</li>
+                        <li>✅ 一对一搜索服务</li>
+                        <li>✅ 专属资源定制</li>
+                        <li>✅ 永久存档权限</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">加入会员</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 / 引流 -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">📱 联系我们</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">💬</div>
+                    <h3>微信群</h3>
+                    <p>扫码加入资源交流群<br>每日分享最新资源</p>
+                    <div class="qr-placeholder">
+                        <span>📷 二维码占位符</span>
+                        <small>替换为你的微信群二维码图片</small>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🐧</div>
+                    <h3>QQ群</h3>
+                    <p>加入QQ资源群<br>文件共享更方便</p>
+                    <div class="qq-info">
+                        <span class="qq-number">群号：123456789</span>
+                        <small>替换为你的QQ群号</small>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <h3>私信咨询</h3>
+                    <p>微信公众号：资源搜搜搜<br>或邮件联系</p>
+                    <div class="email-info">
+                        <span class="email-address">contact@example.com</span>
+                        <small>替换为你的邮箱</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于 -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">关于本站</h2>
+            <div class="about-content">
+                <p>我们是一个专注于数字资源搜索与推荐的团队，致力于帮您快速找到需要的电子书、游戏、漫画、音乐和影视资源。</p>
+                <p>所有资源均为公开可获取的信息整理与精选推荐，不提供任何非法下载服务。</p>
+                <p>💡 <strong>我们的优势：</strong></p>
+                <ul>
+                    <li>多年资源搜索经验，覆盖全网各大平台</li>
+                    <li>人工精选+智能分类，告别无效搜索</li>
+                    <li>每日更新，持续补充新资源</li>
+                    <li>VIP会员享受一对一专属搜索服务</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 资源搜搜搜. All rights reserved.</p>
+            <p class="footer-note">本站仅提供资源搜索与推荐服务，所有资源版权归原作者所有。</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
